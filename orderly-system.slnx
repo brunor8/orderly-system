@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OrderlySystem.Api/OrderlySystem.Api.csproj" />
+    <Project Path="src/OrderlySystem.Application/OrderlySystem.Application.csproj" />
+    <Project Path="src/OrderlySystem.Domain/OrderlySystem.Domain.csproj" />
+    <Project Path="src/OrderlySystem.Infrastructure/OrderlySystem.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrderlySystem.UnitTests/OrderlySystem.UnitTests.csproj" />
+  </Folder>
+</Solution>
